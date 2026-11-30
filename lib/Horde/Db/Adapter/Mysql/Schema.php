@@ -543,7 +543,7 @@ class Horde_Db_Adapter_Mysql_Schema extends Horde_Db_Adapter_Base_Schema
             }
 
             $nativeLimit = is_array($native) ? $native['limit'] : null;
-            if (is_integer($nativeLimit)) {
+            if (is_int($nativeLimit)) {
                 $limit = $nativeLimit - 1;
             }
         }

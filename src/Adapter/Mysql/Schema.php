@@ -579,7 +579,7 @@ class Schema extends BaseSchema
             }
 
             $nativeLimit = is_array($native) ? $native['limit'] : null;
-            if (is_integer($nativeLimit)) {
+            if (is_int($nativeLimit)) {
                 $limit = $nativeLimit - 1;
             }
         }

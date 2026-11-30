@@ -979,7 +979,7 @@ abstract class Schema
 
             // If there is no explicit limit, adjust $nativeLimit for unsigned
             // integers.
-            if (!empty($unsigned) && empty($limit) && is_integer($nativeLimit)) {
+            if (!empty($unsigned) && empty($limit) && is_int($nativeLimit)) {
                 $nativeLimit--;
             }
 
