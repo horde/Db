@@ -195,6 +195,8 @@ abstract class Base implements Adapter
 
     /**
      * Serialize callback.
+     *
+     * @todo FRAMEWORK_7_0: Replace __sleep() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __sleep()
     {
@@ -203,6 +205,8 @@ abstract class Base implements Adapter
 
     /**
      * Unserialize callback.
+     *
+     * @todo FRAMEWORK_7_0: Replace __wakeup() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __wakeup()
     {

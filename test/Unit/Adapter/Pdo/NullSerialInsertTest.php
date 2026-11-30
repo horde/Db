@@ -26,6 +26,7 @@ use PHPUnit\Framework\TestCase;
  * @copyright  2026 The Horde Project
  * @license    http://www.horde.org/licenses/bsd BSD
  * @package    Db
+ * @coversNothing
  */
 class NullSerialInsertTest extends TestCase
 {
