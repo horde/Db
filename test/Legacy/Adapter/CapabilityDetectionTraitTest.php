@@ -200,7 +200,6 @@ class CapabilityDetectionTraitTest extends TestCase
         // Access protected method via reflection
         $reflection = new ReflectionClass($adapter);
         $method = $reflection->getMethod('getAvailableCapabilities');
-        $method->setAccessible(true);
 
         $capabilities = $method->invoke($adapter, $adapter->getServerCapabilities());
 
