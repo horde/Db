@@ -175,6 +175,8 @@ abstract class Horde_Db_Adapter_Base implements Horde_Db_Adapter
 
     /**
      * Serialize callback.
+     *
+     * @todo FRAMEWORK_7_0: Replace __sleep() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __sleep()
     {
@@ -183,6 +185,8 @@ abstract class Horde_Db_Adapter_Base implements Horde_Db_Adapter
 
     /**
      * Unserialize callback.
+     *
+     * @todo FRAMEWORK_7_0: Replace __wakeup() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __wakeup()
     {
